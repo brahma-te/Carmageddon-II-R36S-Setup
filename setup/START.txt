@@ -1,0 +1,21 @@
+CARMAGEDDON II   /   R36S   /   dArkOSen
+Unofficial port • 0.81-r19 • Setup 1
+
+1  Install your own GOG copy of Carmageddon II on a PC.
+2  Open "Prepare R36S" and choose the installed game folder.
+   You can also put the installed folder inside GOG first.
+   A GOG setup.exe on its own will not work.
+3  Copy BOTH items from READY/ports into the ports folder on the games card.
+   Back up any previous c2r36s folder first. Do not overwrite a saved game.
+4  Start Ports > Carmageddon II - R36S. Use the right stick to steer.
+   Hold Select + Start for one second to exit.
+
+No internet, Python or account required by this tool.
+Allow around 400 MB of free space in the setup folder and on the card.
+The original game stays untouched. Keep READY private.
+
+On Linux, extract the whole archive to your home folder. If needed, open
+Properties > Permissions and allow the program to run. Requires GTK 3.
+If you use Windows, fully extract the ZIP before starting the application.
+
+See NOTICE.md for the project, source and licenses.

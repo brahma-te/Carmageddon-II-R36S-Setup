@@ -1,0 +1,16 @@
+CARMAGEDDON II   /   R36S   /   dArkOSen
+Unofficial local PortMaster package, 0.81-r19 • Setup 1
+
+Put your own installed GOG game folder inside this data folder.
+The full installation includes DATA, the separate DATA.TWT and carma2.exe.
+MUSIC is optional. GOG setup files alone are not an installed game.
+
+Example: ports/c2r36s/data/Carmageddon 2 Carpocalypse Now/DATA.TWT
+
+Start Ports > Carmageddon II - R36S. Wait for the first import to finish.
+Allow 400 MB extra space for the copy. Future starts reuse gamedata.
+Your original files are left in data. Never share this folder after import.
+Back up c2r36s/gamedata before replacing this port or uninstalling it.
+
+If the game returns to Ports, check c2r36s/setup.log and c2r36s/game.log.
+Controls and license information are in c2r36s/README.md and NOTICE.md.

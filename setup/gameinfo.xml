@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gameList>
+  <game>
+    <path>./Carmageddon II - R36S.sh</path>
+    <name>Carmageddon II - R36S</name>
+    <desc>Unofficial native port for R36S with dArkOSen. Put your installed GOG copy in ports/c2r36s/data before the first start.</desc>
+    <developer>Stainless Software</developer>
+    <genre>Racing</genre>
+    <image>./c2r36s/cover.png</image>
+    <thumbnail>./c2r36s/thumb.png</thumbnail>
+  </game>
+</gameList>
