@@ -23,6 +23,8 @@ Use a 64-bit Windows PC or a 64-bit x86 Linux desktop with GTK 3. On Linux, extr
 2. Put the **installed GOG game folder** inside **ports → c2r36s → data**. Leave about 400 MB free **after** copying it.
 3. Refresh the games list or restart the console. Launch **Ports → Carmageddon II - R36S**. The first launch prepares and checks your files, then starts the game. Use the same menu entry every time.
 
+**Allow about 45–50 seconds for the first launch.** On one R36S with dArkOSen, two clean installs took 44 and 48 seconds from starting the launcher to the game’s main menu. The GOG files were already on the card. Leave the handheld on while it prepares the files. Card speed can change the wait. Later launches skip this step.
+
 ```text
 ports/
 ├── Carmageddon II - R36S.sh
@@ -58,6 +60,13 @@ Check `c2r36s/setup.log` after a failed import and `c2r36s/game.log` after a fai
 
 The icon is read locally from the installed GOG launcher if it has the supported 32×32 icon. Its display depends on your frontend and theme. The launcher leaves global gamelist.xml untouched. No screenshot, original icon, game data or music is included in these downloads.
 
+## What runs on the R36S
+
+- **Engine.** [Carpocalypse2 0.81](https://github.com/Link4Electronics/Carpocalypse2/tree/dbe50604a21df448b4a93086d2e5f0d182829a40) with the r19 changes for R36S runs natively on ARM64 Linux. The Windows game executable is never launched. Wine and Box86/64 are unnecessary.
+- **Graphics and sound.** The BRender graphics code uses OpenGL ES 3 on the Mali-G31. SDL 3.4.16 handles the display through KMSDRM, audio through ALSA and the built-in controls. The R36S changes cover rendering, analog steering, physics and frame pacing.
+- **Setup.** A Bash launcher and a Go helper prepare and verify your local files. The same import code powers the Windows and Linux tools. The icon comes from your own `carma2.exe`. Copying the game to the card and preparing it there both work offline.
+- **Build.** Ubuntu 24.04 under WSL2, an AArch64 GCC cross-compiler, CMake and Ninja build the port. Python packages the downloads. See the [build guide](BUILD.md) to reproduce them.
+
 ## Compatibility and source
 
 This is a community package for local installation, independent of the PortMaster catalogue. The r19 game engine has been tested on one R36S with dArkOSen, ARM64, glibc 2.41, Mali-G31 and a GO-Super controller. The port requires glibc 2.38+, KMSDRM, EGL, OpenGL ES 3 and ALSA. Other handhelds and firmware builds may differ. Intro movies are skipped. See [test results and limitations](STATUS.md).
@@ -65,3 +74,5 @@ This is a community package for local installation, independent of the PortMaste
 The repository contains installer code, packaging files and documentation. [Corresponding source code](https://github.com/brahma-te/Carmageddon-II-R36S-Setup/releases/download/v0.81-r19-setup.1/C2-R36S-Source.zip) for the bundled engine and setup is available in the same release. See [BUILD.md](BUILD.md), [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md). Thanks to the [Carpocalypse2](https://github.com/Link4Electronics/Carpocalypse2) contributors and original game developers.
 
 **Share the setup link only.** Your prepared READY folder and your card contain commercial game files for personal use.
+
+The R36S adaptation, installers and testing on my handheld were done in OpenAI Codex by **GPT-6.3 Astra**.
