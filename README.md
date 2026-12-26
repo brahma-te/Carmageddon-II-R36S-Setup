@@ -1,8 +1,18 @@
 # Carmageddon II on R36S · 0.81-r22
 
+**[Download for PortMaster](https://github.com/brahma-te/Carmageddon-II-R36S-Setup/releases/download/v0.81-r22/c2r36s.zip)** · **[Windows](https://github.com/brahma-te/Carmageddon-II-R36S-Setup/releases/download/v0.81-r22/C2-R36S-Windows.zip)** · **[Linux](https://github.com/brahma-te/Carmageddon-II-R36S-Setup/releases/download/v0.81-r22/C2-R36S-Linux.tar.gz)**
+
+[Українська інструкція](README.uk.md) · [Source and build tools](https://github.com/brahma-te/Carmageddon-II-R36S-Setup/releases/download/v0.81-r22/C2-R36S-Source.zip) · [SHA-256](https://github.com/brahma-te/Carmageddon-II-R36S-Setup/releases/download/v0.81-r22/SHA256SUMS.txt)
+
 Unofficial offline setup for **R36S with dArkOSen**. Bring your own installed [GOG copy of Carmageddon II](https://www.gog.com/en/game/carmageddon_2_carpocalypse_now). Choose **one** method below. Each download includes the open-source ARM64 engine. No command line, Python or internet connection is needed to prepare the game.
 
-Repeated hits deepen dents and deform nearby panels, pillars and the roof. Wheels move with the damaged frame. Each car retains its own stiffness. Panels may fly off a wreck. An extreme hit can split an opponent in two. Detached sections do not block the road. Hold **L1** to repair your car. To cap it at **30 FPS**, go to **Options → Settings → Graphics → FPS LIMIT → 30**. Choose **UNLIMITED** to remove the cap.
+**New in r22.** Repeated hits deepen dents and deform nearby panels, pillars and the roof. Wheels move with the damaged frame. Each car retains its own stiffness. Panels may fly off a wreck. An extreme hit can split an opponent in two. Detached sections do not block the road. Hold **L1** to repair your car. To cap it at **30 FPS**, go to **Options → Settings → Graphics → FPS LIMIT → 30**. Choose **UNLIMITED** to remove the cap.
+
+**Performance.** On one R36S plugged into power, an automated 10-minute drive on City averaged **58 FPS**. Individual frames can take longer. [Tests and limitations](STATUS.md)
+
+**Occasional glitch.** The car can fall through the road. Press **A** to recover a stuck car.
+
+**Updating an existing c2r36s installation?** Back up the launcher and the entire `ports/c2r36s` folder first. Extract `c2r36s.zip` into `ports`, merging folders and replacing the port files. Keep `c2r36s/gamedata` (including saves) and `c2r36s/data` intact.
 
 **Install the GOG game on a PC first.** Use the folder containing `DATA` and `DATA.TWT`. Keep `carma2.exe` there for the original menu icon and `MUSIC` for the soundtrack. The GOG installer alone will not work. The Windows game is never run by this tool.
 
@@ -12,7 +22,7 @@ Repeated hits deepen dents and deform nearby panels, pillars and the roof. Wheel
 2. Copy the **installed GOG game folder** into `ports/c2r36s/data/`. Leave about 400 MB free **after** copying it.
 3. Refresh the games list or restart the console. Launch **Ports → Carmageddon II - R36S**. The first launch prepares and checks your files, then starts the game. Use the same menu entry every time.
 
-**Allow about 45–50 seconds for the first launch.** In r19 on one R36S with dArkOSen, two clean installs took 44 and 48 seconds from starting the launcher to the game’s main menu. The GOG files were already on the card. Leave the handheld on while it prepares the files. Card speed can change the wait. Later launches skip this step.
+**First launch.** Allow roughly a minute for the initial import. On one R36S with dArkOSen, two clean installs of r19 took 44 and 48 seconds from starting the launcher to the game’s main menu. The GOG files were already on the card. Leave the handheld on while it prepares the files. Card speed can change the wait. Later launches skip this step.
 
 ```text
 ports/
@@ -67,6 +77,10 @@ The icon is read locally from the installed GOG launcher if it has the supported
 
 ## Compatibility and source
 
-This is a community package for local installation, independent of the PortMaster catalogue. The r22 test build has been tested on one R36S with dArkOSen, ARM64, glibc 2.41, Mali-G31 and a GO-Super controller. The port requires glibc 2.38+, KMSDRM, EGL, OpenGL ES 3 and ALSA. Other handhelds and firmware builds may differ. Intro movies are skipped. 
+This is a community package for local installation, independent of the PortMaster catalogue. The r22 port was tested on one R36S with dArkOSen, ARM64, glibc 2.41, Mali-G31 and a GO-Super controller. The port requires glibc 2.38+, KMSDRM, EGL, OpenGL ES 3 and ALSA. Other handhelds and firmware builds may differ. Intro movies are skipped.
 
-For the corresponding source see C2-R36S-Source.zip and BUILD.md. Keep your prepared READY folder and card private.
+The repository contains installer code, packaging files and documentation. [Corresponding source code](https://github.com/brahma-te/Carmageddon-II-R36S-Setup/releases/download/v0.81-r22/C2-R36S-Source.zip) for the bundled engine and setup is available in the same release. See [BUILD.md](BUILD.md), [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md). Thanks to the [Carpocalypse2](https://github.com/Link4Electronics/Carpocalypse2) contributors and original game developers.
+
+**Share the setup link only.** Your prepared READY folder and your card contain commercial game files for personal use.
+
+The R36S adaptation, installers and testing on my handheld were done in OpenAI Codex by **GPT-6.3 Astra**.

@@ -1,6 +1,6 @@
 # Rebuild the offline installers
 
-Use the accompanying C2-R36S-Source.zip.
+Use [C2-R36S-Source.zip](https://github.com/brahma-te/Carmageddon-II-R36S-Setup/releases/download/v0.81-r22/C2-R36S-Source.zip) to rebuild the r22 release. It includes the engine, setup tools and the exact documentation embedded in the installers. GitHub’s automatic source archives contain only this setup repository. The [v0.81-r22 tag](https://github.com/brahma-te/Carmageddon-II-R36S-Setup/tree/v0.81-r22) matches the setup files in the complete archive. The main branch also contains updated download links and test results.
 
 ## Build everything
 
