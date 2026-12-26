@@ -1,4 +1,4 @@
-"""Build offline installers from an audited copy of the open r19 port. No game input."""
+"""Build offline installers from an audited copy of the open r22 port. No game input."""
 import argparse
 import gzip
 from hashlib import sha256
@@ -15,7 +15,7 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 NAME = "Carmageddon II - R36S.sh"
-OFFICIAL = "47c2fe63f67642290eed26f3826a2f4ba3e32c5ef372af77c3f25461ad3a4972"
+OFFICIAL = "7a55142d0e2bee97a16b04543ea931da3972ceffc4ec262ea58fe26349f461f3"
 DATE = (2026, 12, 16, 0, 0, 0)
 EPOCH = 1797372000  # 2026-12-16 00:00 in Kyiv
 GO_FILES = ("go.mod", "desktop.go", "ui_linux.go", "ui_windows.go", "data.go",
@@ -75,13 +75,13 @@ def compile_go(tmp, system, arch, handheld=False):
 
 def prepare_port(tmp, port, allow_rebuild=False):
     if not allow_rebuild:
-        require(digest(port.read_bytes()) == OFFICIAL, "Use the official 0.81-r19 ZIP")
+        require(digest(port.read_bytes()) == OFFICIAL, "Use the official 0.81-r22 ZIP")
     with ZipFile(port) as z:
         files = {n: z.read(n) for n in z.namelist()}
         require(len(z.namelist()) == len(files) == 18, "Unexpected engine archive")
     src = "carpocalypse2/"
     require(files.pop(src+"SHA256SUMS") == manifest(files), "Bad port checksums")
-    require(b"0.81-r19" in files[src+"VERSIONS.txt"], "Wrong version")
+    require(b"0.81-r22" in files[src+"VERSIONS.txt"], "Wrong version")
     require(all("/gamedata/" not in k or k.endswith("/gamedata/README.md") for k in files),
             "Game data must stay outside this package")
     exe = compile_go(tmp, "linux", "arm64", True)
@@ -115,9 +115,9 @@ def prepare_port(tmp, port, allow_rebuild=False):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("engine", type=Path, help="r19 port ZIP without any GOG assets")
+    ap.add_argument("engine", type=Path, help="r22 port ZIP without any GOG assets")
     ap.add_argument("--local-rebuild", action="store_true",
-                    help="Use a locally rebuilt r19 from the supplied sources, with a different compiler hash")
+                    help="Use a locally rebuilt r22 from the supplied sources, with a different compiler hash")
     ap.add_argument("--out", type=Path, default=ROOT/"build"/"dist")
     args = ap.parse_args()
     args.out.mkdir(exist_ok=True, parents=True)

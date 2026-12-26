@@ -1,5 +1,5 @@
 CARMAGEDDON II   /   R36S   /   dArkOSen
-Unofficial local PortMaster package, 0.81-r19 • Setup 1
+Unofficial local PortMaster package, 0.81-r22 • Setup r22
 
 Put your own installed GOG game folder inside this data folder.
 The full installation includes DATA, the separate DATA.TWT and carma2.exe.

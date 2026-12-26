@@ -26,7 +26,7 @@ bash tools/build.sh -G Ninja
 sys.path.insert(0, str(ENGINE/"tools"))
 import package as engine_package
 
-# Only static r19 components, rebuilt binaries and license texts.
+# Only static r22 components, rebuilt binaries and license texts.
 p = engine_package
 payload = {k:(p.PORT/k).read_bytes() for k in p.STATIC}
 payload.update(p.license_files())

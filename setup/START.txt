@@ -1,5 +1,5 @@
 CARMAGEDDON II   /   R36S   /   dArkOSen
-Unofficial port • 0.81-r19 • Setup 1
+Unofficial port • 0.81-r22 • Setup r22
 
 1  Install your own GOG copy of Carmageddon II on a PC.
 2  Open "Prepare R36S" and choose the installed game folder.

@@ -8,7 +8,7 @@
     "items_opt": null,
     "attr": {
         "title": "Carmageddon II - R36S",
-        "desc": "Unofficial native port using Carpocalypse2 0.81-r19. Tested on R36S with dArkOSen. Requires your own installed GOG copy.",
+        "desc": "Unofficial native port using Carpocalypse2 0.81-r22. Tested on R36S with dArkOSen. Requires your own installed GOG copy.",
         "inst": "Copy your installed game folder into ports/c2r36s/data and start Carmageddon II - R36S. The first launch prepares the files and starts the game.",
         "genres": [
             "racing",

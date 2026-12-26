@@ -1,6 +1,6 @@
 # Rebuild the offline installers
 
-The Git repository holds the setup tools and documentation. Download [C2-R36S-Source.zip](https://github.com/brahma-te/Carmageddon-II-R36S-Setup/releases/download/v0.81-r19-setup.1/C2-R36S-Source.zip) in the release assets for the complete corresponding source, including the engine. GitHub's automatic "Source code" download contains just this repository.
+Use the accompanying C2-R36S-Source.zip.
 
 ## Build everything
 
@@ -22,13 +22,13 @@ The script checks SOURCE.sha256, copies the included Linux tree, fetches the Ubu
 
 ## Repackage the original port
 
-If you already have the verified, data-free r19 ZIP, only the setup code is needed.
+If you already have the verified, data-free r22 ZIP, only the setup code is needed.
 
 ```bash
-python3 setup/build.py /path/to/Carmageddon-II-R36S-dArkOSen-0.81-r19.zip
+python3 setup/build.py /path/to/Carmageddon-II-R36S-dArkOSen-0.81-r22.zip
 ```
 
-The packaging command checks the published r19 digest by default. The rebuild path allows the compiler output to differ and still checks the selected components and the archive manifest. A different Go compiler, linker or Ubuntu update may change binary hashes.
+The packaging command checks the local r22 digest by default. The rebuild path allows the compiler output to differ and still checks the selected components and the archive manifest. A different Go compiler, linker or Ubuntu update may change binary hashes.
 
 ## Publishing
 
