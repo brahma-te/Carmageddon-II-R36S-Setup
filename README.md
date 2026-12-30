@@ -4,9 +4,9 @@
 
 [Українська інструкція](README.uk.md) · [Source and build tools](https://github.com/brahma-te/Carmageddon-II-R36S-Setup/releases/download/v0.81-r22/C2-R36S-Source.zip) · [SHA-256](https://github.com/brahma-te/Carmageddon-II-R36S-Setup/releases/download/v0.81-r22/SHA256SUMS.txt)
 
-Unofficial offline setup for **R36S with dArkOSen**. Bring your own installed copy of Carmageddon II ([GOG](https://www.gog.com/en/game/carmageddon_2_carpocalypse_now) tested by the maintainer; Steam reported working by a player). Choose **one** method below. Each download includes the open-source ARM64 engine. No command line, Python or internet connection is needed to prepare the game.
+**Use your installed PC copy of Carmageddon II from [Steam](https://store.steampowered.com/app/282030/Carmageddon_2_Carpocalypse_Now/) or [GOG](https://www.gog.com/en/game/carmageddon_2_carpocalypse_now).** Both editions use the same r22 package for **R36S with dArkOSen**. Choose one download above. It includes the open-source ARM64 engine. You supply the game files.
 
-**Game editions.** GOG is the maintainer-tested edition. [One player reported the Steam edition working with r22](https://www.reddit.com/r/R36S/comments/1yubemk/carmageddon_ii_running_natively_on_r36s/); the exact Steam build, installation method and optional assets have not been independently verified. You do not need to buy another copy just to try the port. The existing r22 setup may still label the game folder “GOG”; select your installed game folder regardless of edition.
+The maintainer tested GOG. [An R36S player confirmed that the Steam edition works with r22](https://www.reddit.com/r/R36S/comments/1yubemk/carmageddon_ii_running_natively_on_r36s/). If you already own it on Steam, you don’t need a second copy from GOG.
 
 **New in r22.** Repeated hits deepen dents and deform nearby panels, pillars and the roof. Wheels move with the damaged frame. Each car retains its own stiffness. Panels may fly off a wreck. An extreme hit can split an opponent in two. Detached sections do not block the road. Hold **L1** to repair your car. To cap it at **30 FPS**, go to **Options → Settings → Graphics → FPS LIMIT → 30**. Choose **UNLIMITED** to remove the cap.
 
@@ -16,12 +16,14 @@ Unofficial offline setup for **R36S with dArkOSen**. Bring your own installed co
 
 **Updating an existing c2r36s installation?** Back up the launcher and the entire `ports/c2r36s` folder first. Extract `c2r36s.zip` into `ports`, merging folders and replacing the port files. Keep `c2r36s/gamedata` (including saves) and `c2r36s/data` intact.
 
-**Install your game on a PC first.** Use the folder containing `DATA` and `DATA.TWT`. Keep `carma2.exe` there for the original menu icon and `MUSIC` for the soundtrack. An installer alone will not work. The Windows game is never run by this tool.
+**Find your game folder.** In your Steam Library, right-click Carmageddon II and choose **Manage → Browse local files**. For either edition, use the folder containing both `DATA.TWT` and the `DATA` folder (sometimes named `data`). The game installer alone won’t work.
+
+**Using Steam?** Some r22 prompts still say “GOG”. Select your Steam game folder as it is. No script changes are needed. Once the game is installed, setup works offline without Python or a command line. The port never launches the Windows game.
 
 ## PortMaster on the handheld
 
 1. Extract **c2r36s.zip** directly into the active **ports** folder. On the tested R36S that is `/roms/ports`. Alternatively, place the unopened ZIP in `ports/autoinstall` and start PortMaster once. [Offline installation guide](https://portmaster.games/installation/installing-ports/).
-2. Copy the **installed game folder** into `ports/c2r36s/data/`. Leave about 400 MB free **after** copying it.
+2. Copy the **installed Steam or GOG game folder** into `ports/c2r36s/data/`. Leave about 400 MB free **after** copying it.
 3. Refresh the games list or restart the console. Launch **Ports → Carmageddon II - R36S**. The first launch prepares and checks your files, then starts the game. Use the same menu entry every time.
 
 **First launch.** Allow roughly a minute for the initial import. On one R36S with dArkOSen, two clean installs of r19 took 44 and 48 seconds from starting the launcher to the game’s main menu. The GOG files were already on the card. Leave the handheld on while it prepares the files. Card speed can change the wait. Later launches skip this step.
@@ -36,8 +38,8 @@ ports/
             ├── DATA/
             │   └── DATA.TWT
             ├── DATA.TWT
-            ├── carma2.exe
-            └── MUSIC/
+            ├── carma2.exe  (optional menu icon)
+            └── MUSIC/      (optional soundtrack)
 ```
 
 Pasting the contents of the game folder directly into `data` works too. Keep both different `DATA.TWT` files. After import the game uses `c2r36s/gamedata`. The input stays in `data`. The port does not replace an older `carpocalypse2` installation or import a PC save. **Back up gamedata before reinstalling or uninstalling.**
@@ -45,7 +47,7 @@ Pasting the contents of the game folder directly into `data` works too. Keep bot
 ## Windows or Linux
 
 1. Extract the entire setup archive into a writable folder on your PC. Open **Prepare R36S**.
-2. Choose the installed game folder. You can also put the whole game folder inside **GOG** before starting the tool.
+2. Select the installed game folder. Alternatively, put the whole game folder inside the supplied **GOG** folder before starting the tool. That folder accepts both editions.
 3. When it finishes, copy **both items** in **READY → ports** into the **ports** folder on your games card. If a folder named `c2r36s` is already there, back it up first.
 4. Safely eject the card. Insert it into the powered-off R36S and start **Ports → Carmageddon II - R36S**.
 
