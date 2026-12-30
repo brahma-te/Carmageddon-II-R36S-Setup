@@ -1,9 +1,10 @@
 CARMAGEDDON II   /   R36S   /   dArkOSen
 Unofficial local PortMaster package, 0.81-r22 • Setup r22
 
-Put your own installed GOG game folder inside this data folder.
+Put your own installed game folder inside this data folder.
+GOG was maintainer-tested; Steam was reported working by one player.
 The full installation includes DATA, the separate DATA.TWT and carma2.exe.
-MUSIC is optional. GOG setup files alone are not an installed game.
+MUSIC is optional. Setup files alone are not an installed game.
 
 Example: ports/c2r36s/data/Carmageddon 2 Carpocalypse Now/DATA.TWT
 

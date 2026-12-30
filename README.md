@@ -4,7 +4,9 @@
 
 [Українська інструкція](README.uk.md) · [Source and build tools](https://github.com/brahma-te/Carmageddon-II-R36S-Setup/releases/download/v0.81-r22/C2-R36S-Source.zip) · [SHA-256](https://github.com/brahma-te/Carmageddon-II-R36S-Setup/releases/download/v0.81-r22/SHA256SUMS.txt)
 
-Unofficial offline setup for **R36S with dArkOSen**. Bring your own installed [GOG copy of Carmageddon II](https://www.gog.com/en/game/carmageddon_2_carpocalypse_now). Choose **one** method below. Each download includes the open-source ARM64 engine. No command line, Python or internet connection is needed to prepare the game.
+Unofficial offline setup for **R36S with dArkOSen**. Bring your own installed copy of Carmageddon II ([GOG](https://www.gog.com/en/game/carmageddon_2_carpocalypse_now) tested by the maintainer; Steam reported working by a player). Choose **one** method below. Each download includes the open-source ARM64 engine. No command line, Python or internet connection is needed to prepare the game.
+
+**Game editions.** GOG is the maintainer-tested edition. [One player reported the Steam edition working with r22](https://www.reddit.com/r/R36S/comments/1yubemk/carmageddon_ii_running_natively_on_r36s/); the exact Steam build, installation method and optional assets have not been independently verified. You do not need to buy another copy just to try the port. The existing r22 setup may still label the game folder “GOG”; select your installed game folder regardless of edition.
 
 **New in r22.** Repeated hits deepen dents and deform nearby panels, pillars and the roof. Wheels move with the damaged frame. Each car retains its own stiffness. Panels may fly off a wreck. An extreme hit can split an opponent in two. Detached sections do not block the road. Hold **L1** to repair your car. To cap it at **30 FPS**, go to **Options → Settings → Graphics → FPS LIMIT → 30**. Choose **UNLIMITED** to remove the cap.
 
@@ -14,12 +16,12 @@ Unofficial offline setup for **R36S with dArkOSen**. Bring your own installed [G
 
 **Updating an existing c2r36s installation?** Back up the launcher and the entire `ports/c2r36s` folder first. Extract `c2r36s.zip` into `ports`, merging folders and replacing the port files. Keep `c2r36s/gamedata` (including saves) and `c2r36s/data` intact.
 
-**Install the GOG game on a PC first.** Use the folder containing `DATA` and `DATA.TWT`. Keep `carma2.exe` there for the original menu icon and `MUSIC` for the soundtrack. The GOG installer alone will not work. The Windows game is never run by this tool.
+**Install your game on a PC first.** Use the folder containing `DATA` and `DATA.TWT`. Keep `carma2.exe` there for the original menu icon and `MUSIC` for the soundtrack. An installer alone will not work. The Windows game is never run by this tool.
 
 ## PortMaster on the handheld
 
 1. Extract **c2r36s.zip** directly into the active **ports** folder. On the tested R36S that is `/roms/ports`. Alternatively, place the unopened ZIP in `ports/autoinstall` and start PortMaster once. [Offline installation guide](https://portmaster.games/installation/installing-ports/).
-2. Copy the **installed GOG game folder** into `ports/c2r36s/data/`. Leave about 400 MB free **after** copying it.
+2. Copy the **installed game folder** into `ports/c2r36s/data/`. Leave about 400 MB free **after** copying it.
 3. Refresh the games list or restart the console. Launch **Ports → Carmageddon II - R36S**. The first launch prepares and checks your files, then starts the game. Use the same menu entry every time.
 
 **First launch.** Allow roughly a minute for the initial import. On one R36S with dArkOSen, two clean installs of r19 took 44 and 48 seconds from starting the launcher to the game’s main menu. The GOG files were already on the card. Leave the handheld on while it prepares the files. Card speed can change the wait. Later launches skip this step.
@@ -66,7 +68,7 @@ Use a 64-bit Windows PC or a 64-bit x86 Linux desktop with GTK 3. On Linux, extr
 
 Check `c2r36s/setup.log` after a failed import and `c2r36s/game.log` after a failed game launch. Check the free space, the two DATA.TWT files and write access. Fix the input and start the same entry again. If a partial or older `gamedata` folder already exists, keep a backup and move it aside before retrying. Never delete your only save.
 
-The icon is read locally from the installed GOG launcher if it has the supported 32×32 icon. Its display depends on your frontend and theme. The launcher leaves global gamelist.xml untouched. No screenshot, original icon, game data or music is included in these downloads.
+The icon is read locally from the installed game launcher if it has the supported 32×32 icon. Its display depends on your frontend and theme. The launcher leaves global gamelist.xml untouched. No screenshot, original icon, game data or music is included in these downloads.
 
 ## What runs on the R36S
 

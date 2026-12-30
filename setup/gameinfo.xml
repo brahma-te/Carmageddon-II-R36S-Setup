@@ -3,7 +3,7 @@
   <game>
     <path>./Carmageddon II - R36S.sh</path>
     <name>Carmageddon II - R36S</name>
-    <desc>Unofficial native port for R36S with dArkOSen. Put your installed GOG copy in ports/c2r36s/data before the first start.</desc>
+    <desc>Unofficial native port for R36S with dArkOSen. Put your installed game copy in ports/c2r36s/data before the first start. GOG tested by the maintainer; Steam reported working by a player.</desc>
     <developer>Stainless Software</developer>
     <genre>Racing</genre>
     <image>./c2r36s/cover.png</image>

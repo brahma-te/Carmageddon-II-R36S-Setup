@@ -4,7 +4,7 @@ Use [C2-R36S-Source.zip](https://github.com/brahma-te/Carmageddon-II-R36S-Setup/
 
 ## Build everything
 
-Use Ubuntu 24.04 x86-64 or Ubuntu 24.04 on WSL2. Extract the source archive inside your Linux home folder, keeping its directory structure. You need internet for Ubuntu packages and the pinned SDL source. The build does not read your GOG installation.
+Use Ubuntu 24.04 x86-64 or Ubuntu 24.04 on WSL2. Extract the source archive inside your Linux home folder, keeping its directory structure. You need internet for Ubuntu packages and the pinned SDL source. The build does not read your installed game files.
 
 ```bash
 sudo apt update

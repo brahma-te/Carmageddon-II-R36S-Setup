@@ -19,7 +19,11 @@ Performance can vary with the track, hardware and firmware. Brief stalls are pos
 - Seven paired tests on R36S compared repeated hits in r21 and r22. In one six-hit test on the Slam Sedan’s door, the number of displaced body vertices increased from 24 to 633. Mechanical damage rules are unchanged. Hold **L1** for repairs.
 - The player reported occasionally falling through the road and described it as a minor glitch. **A** is the recovery control. These tests did not establish the cause or verify recovery in every case.
 - Two long desktop tests on tracks 8 and 16 ended early in r21. Those particular runs have not been repeated on r22.
-- Only one R36S firmware and controller combination was tested. The Windows helper is unsigned. Original game files must come from your own installed GOG copy.
+- Only one R36S firmware and controller combination was tested. The Windows helper is unsigned. Original game files must come from your own installed copy. GOG was used for the maintainer's tests.
+
+## Community compatibility report · Steam
+
+On 29 December 2026, [one player reported that the Steam edition worked with r22](https://www.reddit.com/r/R36S/comments/1yubemk/carmageddon_ii_running_natively_on_r36s/) without problems. The exact Steam build, installation route, optional icon/music and long-run behavior were not independently verified. The r22 performance and setup figures above and below are not Steam test results.
 
 ## Earlier setup checks · r19
 
